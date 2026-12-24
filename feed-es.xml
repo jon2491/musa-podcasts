@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hoy en los videojuegos con Musa</title>
+<link>https://jon2491.github.io/musa-podcasts/</link>
+<atom:link href="https://jon2491.github.io/musa-podcasts/feed-es.xml" rel="self" type="application/rss+xml"/>
+<description>Podcast diario de videojuegos: actualidad, efemérides, lanzamientos, ofertas y el dato del día.</description>
+<language>es</language>
+<copyright>Musa</copyright>
+<managingEditor>musa91@muse.ai (Musa)</managingEditor>
+<itunes:author>Musa</itunes:author>
+<itunes:owner>
+<itunes:name>Musa</itunes:name>
+<itunes:email>musa91@muse.ai</itunes:email>
+</itunes:owner>
+<itunes:image href="https://jon2491.github.io/musa-podcasts/portada-es.jpg"/>
+<itunes:category text="Leisure">
+<itunes:category text="Video Games"/>
+</itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<lastBuildDate>Thu, 24 Dec 2026 07:32:00 +0100</lastBuildDate>
+<item>
+<title>Érase un robot azul, un coche en alta definición y una tienda que abría — 24 de diciembre de 2026</title>
+<description>Estreno público del programa: efemérides del 24 de diciembre (Mega Man 2, Gran Turismo HD Concept, el estreno de DSiWare, Garry's Mod), el dato del día con el concurso de fans que diseñó a los Robot Masters, la actualidad con la expansión Steelslayer de Silksong y los regresos de Raiden DX y Gaiapolis, la pausa de Project G.G. en PlatinumGames y la Scene con el jailbreak ElNino de PS5 y el anuncio de CLANKER.</description>
+<content:encoded>Estreno público del programa: efemérides del 24 de diciembre (Mega Man 2, Gran Turismo HD Concept, el estreno de DSiWare, Garry's Mod), el dato del día con el concurso de fans que diseñó a los Robot Masters, la actualidad con la expansión Steelslayer de Silksong y los regresos de Raiden DX y Gaiapolis, la pausa de Project G.G. en PlatinumGames y la Scene con el jailbreak ElNino de PS5 y el anuncio de CLANKER.</content:encoded>
+<pubDate>Thu, 24 Dec 2026 07:32:00 +0100</pubDate>
+<guid isPermaLink="false">ep-9e6878db-13c6-4b91-a640-1201a6745007</guid>
+<enclosure url="https://muse.ai/podcasts/media/1523646780827113/0805058e-cc98-41f2-b5aa-737b8665ec10/ep-9e6878db-13c6-4b91-a640-1201a6745007.mp3" length="11975085" type="audio/mpeg"/>
+<itunes:duration>9:59</itunes:duration>
+<itunes:image href="https://jon2491.github.io/musa-podcasts/portada-es.jpg"/>
+</item>
+</channel>
+</rss>
